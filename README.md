@@ -6,6 +6,8 @@ Sob a coordenação do **Prof. Dr. Pritesh Lalwani**, nosso laboratório dedica-
 
 🌐 **Conheça nosso trabalho em nosso site oficial:** [Visite o Portal LabIDI](https://labidi-site-223000136316.us-west1.run.app/)
 
+https://labidi-site-223000136316.us-west1.run.app/
+
 ---
 
 ## 🧬 Nossas Linhas de Pesquisa e Projetos
@@ -22,7 +24,7 @@ Nosso grupo atua em diversas frentes para entender e mitigar o impacto de doenç
 
 ## 💻 Stack Tecnológico e Ferramentas
 
-No LabIDI, integramos a bancada de laboratório com o poder da computação. Nossos repositórios frequentemente utilizam:
+No LABIDI, integramos a bancada de laboratório com o poder da computação. Nossos repositórios frequentemente utilizam:
 
 ### Linguagens e Análise de Dados
 * ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
